@@ -1,3 +1,4 @@
+xmlns:android="http://android.com"
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://android.com"
     android:id="@+id/slotContainer"
