@@ -6,7 +6,6 @@
     android:background="#121212"
     android:padding="12dp">
 
-    <!-- Top Status & MIDI Channel Selector Bar -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -50,7 +49,6 @@
             android:textColor="#FFFFFF" />
     </LinearLayout>
 
-    <!-- Live Hit Monitor -->
     <TextView
         android:id="@+id/txtLastHit"
         android:layout_width="match_parent"
@@ -60,7 +58,6 @@
         android:textSize="14sp"
         android:paddingBottom="8dp" />
 
-    <!-- 128 MIDI Notes Grid (0 - 127) -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerNotes"
         android:layout_width="match_parent"
