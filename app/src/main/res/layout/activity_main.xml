@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:padding="12dp">
+
+    <!-- Top Status & MIDI Channel Selector Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#1E1E1E"
+        android:padding="10dp"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:id="@+id/txtMidiStatus"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="USB MIDI Devices: Searching..."
+            android:textColor="#00E676"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Channel: "
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+        <Spinner
+            android:id="@+id/spinnerChannel"
+            android:layout_width="140dp"
+            android:layout_height="40dp"
+            android:background="#333333"
+            android:padding="4dp" />
+
+        <Button
+            android:id="@+id/btnRefreshMidi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Scan MIDI"
+            android:layout_marginStart="12dp"
+            android:backgroundTint="#2979FF"
+            android:textColor="#FFFFFF" />
+    </LinearLayout>
+
+    <!-- Live Hit Monitor -->
+    <TextView
+        android:id="@+id/txtLastHit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Last Hit: None | Auto-Follow Channel: ON"
+        android:textColor="#FFD600"
+        android:textSize="14sp"
+        android:paddingBottom="8dp" />
+
+    <!-- 128 MIDI Notes Grid (0 - 127) -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerNotes"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>
